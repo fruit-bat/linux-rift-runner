@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 10">
+  <!-- The warship's core: a pulsing ball of energy in its jaws -->
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#ff80ff"/>
+      <stop offset="0.8" stop-color="#a000e0"/>
+      <stop offset="1" stop-color="#a000e0" stop-opacity="0.6"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="6" cy="5" rx="5.9" ry="4.9" fill="url(#g)"/>
+  <ellipse cx="6" cy="5" rx="3.6" ry="2.8" fill="none" stroke="#ffffff" stroke-width="0.35" opacity="0.6"/>
+  <ellipse cx="4.6" cy="3.4" rx="1.4" ry="0.8" fill="#ffffff" opacity="0.8"/>
+</svg>

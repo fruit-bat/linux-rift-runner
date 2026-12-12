@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 12">
+  <!-- A rocket on the ground: a white body, red nose and fins, a porthole -->
+  <defs>
+    <linearGradient id="b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#9a9aa8"/>
+      <stop offset="0.35" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#e0e0e8"/>
+      <stop offset="1" stop-color="#8a8a98"/>
+    </linearGradient>
+    <linearGradient id="r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#900000"/>
+      <stop offset="0.4" stop-color="#ff5050"/>
+      <stop offset="1" stop-color="#900000"/>
+    </linearGradient>
+  </defs>
+  <path d="M1.6 9.4 L0.1 11.2 L0.1 12 L2.4 11 Z M6.4 9.4 L7.9 11.2 L7.9 12 L5.6 11 Z" fill="url(#r)" stroke="#500000" stroke-width="0.2"/>
+  <path d="M2.2 2.3 L5.8 2.3 L5.9 10.9 L2.1 10.9 Z" fill="url(#b)" stroke="#505060" stroke-width="0.22"/>
+  <path d="M4 0 C5.2 0.6 5.9 1.4 5.9 2.4 L2.1 2.4 C2.1 1.4 2.8 0.6 4 0 Z" fill="url(#r)" stroke="#500000" stroke-width="0.22"/>
+  <rect x="2.15" y="6.2" width="3.7" height="0.8" fill="url(#r)"/>
+  <circle cx="4" cy="3.9" r="0.8" fill="#20a8ff" stroke="#404050" stroke-width="0.2"/>
+  <circle cx="3.75" cy="3.65" r="0.25" fill="#ffffff"/>
+  <rect x="3" y="10.9" width="2" height="1.1" fill="#808088"/>
+</svg>

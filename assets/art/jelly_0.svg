@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 21">
+  <!-- A jellyfish: a glowing pink bell, frilled, trailing wavy tentacles; squeezed to push up -->
+  <defs>
+    <radialGradient id="bell" cx="40%" cy="25%" r="85%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.25" stop-color="#ffb0ec"/>
+      <stop offset="0.7" stop-color="#ff60d8"/>
+      <stop offset="1" stop-color="#a00090"/>
+    </radialGradient>
+    <linearGradient id="tent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#d0f4ff"/>
+      <stop offset="1" stop-color="#60c0ff" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <path d="M2.00 8.2 C3.20 11 0.80 14 2.00 16 S2.80 19 2.00 20.50" fill="none" stroke="url(#tent)" stroke-width="0.7" stroke-linecap="round"/><path d="M5.00 8.2 C3.80 11 6.20 14 5.00 16 S4.20 19 5.00 20.50" fill="none" stroke="url(#tent)" stroke-width="0.7" stroke-linecap="round"/><path d="M8.00 8.2 C9.20 11 6.80 14 8.00 16 S8.80 19 8.00 20.50" fill="none" stroke="url(#tent)" stroke-width="0.7" stroke-linecap="round"/><path d="M11.00 8.2 C9.80 11 12.20 14 11.00 16 S10.20 19 11.00 20.50" fill="none" stroke="url(#tent)" stroke-width="0.7" stroke-linecap="round"/><path d="M14.00 8.2 C15.20 11 12.80 14 14.00 16 S14.80 19 14.00 20.50" fill="none" stroke="url(#tent)" stroke-width="0.7" stroke-linecap="round"/><path d="M17.00 8.2 C15.80 11 18.20 14 17.00 16 S16.20 19 17.00 20.50" fill="none" stroke="url(#tent)" stroke-width="0.7" stroke-linecap="round"/>
+  <path d="M0.40 7.5 Q1.60 9.2 2.80 7.5 Z" fill="#c800a0"/><path d="M2.80 7.5 Q4.00 9.2 5.20 7.5 Z" fill="#c800a0"/><path d="M5.20 7.5 Q6.40 9.2 7.60 7.5 Z" fill="#c800a0"/><path d="M7.60 7.5 Q8.80 9.2 10.00 7.5 Z" fill="#c800a0"/><path d="M10.00 7.5 Q11.20 9.2 12.40 7.5 Z" fill="#c800a0"/><path d="M12.40 7.5 Q13.60 9.2 14.80 7.5 Z" fill="#c800a0"/><path d="M14.80 7.5 Q16.00 9.2 17.20 7.5 Z" fill="#c800a0"/><path d="M17.20 7.5 Q18.40 9.2 19.60 7.5 Z" fill="#c800a0"/>
+  <path d="M0.4 7.6 C0.4 3 4.4 0 10 0 C15.6 0 19.6 3 19.6 7.6 Z" fill="url(#bell)" stroke="#a00090" stroke-width="0.35"/>
+  <ellipse cx="7.2" cy="5.8" rx="1.3" ry="0.8" fill="#a000e0" opacity="0.7"/><ellipse cx="12.8" cy="5.8" rx="1.3" ry="0.8" fill="#a000e0" opacity="0.7"/><ellipse cx="10" cy="6.6" rx="2.6" ry="0.7" fill="#a000e0" opacity="0.6"/>
+  <ellipse cx="6.5" cy="2.6" rx="1.8" ry="0.9" transform="rotate(-25 6.5 2.6)" fill="#ffffff" opacity="0.85"/>
+</svg>

@@ -1,0 +1,52 @@
+# Builds the game, runs the test runner over a few scenarios to check it
+# still builds and plays, and makes the .deb, kept with the run. A tag v<version>
+# (v1.2.0) makes a release of that name with the .deb, of that version, on it.
+name: build
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build pkg-config libsdl3-dev libsdl3-image-dev glslc libfluidsynth-dev libfreetype-dev dpkg-dev file
+      - name: Build
+        run: |
+          if [ "$GITHUB_REF_TYPE" = tag ]; then
+            cmake -B build -G Ninja -DRR_VERSION="${GITHUB_REF_NAME#v}"
+          else
+            cmake -B build -G Ninja
+          fi
+          cmake --build build
+      - name: Play
+        run: |
+          for m in attract play boss giants powers; do
+            ./build/rift-runner-test $m 3000 frames
+          done
+      - name: Package
+        run: cmake --build build --target package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rift-runner-deb
+          path: build/*.deb
+      - name: Release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" build/*.deb --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" build/*.deb --title "Rift Runner $GITHUB_REF_NAME" --generate-notes
+          fi

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40">
+  <!-- The warship, facing left: an armoured hull, its jaws open at the front round the core -->
+  <defs>
+    <linearGradient id="h" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#e0e0f4"/>
+      <stop offset="0.18" stop-color="#9a9ab8"/>
+      <stop offset="0.5" stop-color="#7c7c9c"/>
+      <stop offset="0.82" stop-color="#585878"/>
+      <stop offset="1" stop-color="#2c2c48"/>
+    </linearGradient>
+    <linearGradient id="arm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#d8d8f0"/>
+      <stop offset="0.5" stop-color="#8888a8"/>
+      <stop offset="1" stop-color="#40405c"/>
+    </linearGradient>
+    <linearGradient id="eng" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#ff7000"/>
+      <stop offset="0.6" stop-color="#ffc040"/>
+      <stop offset="1" stop-color="#fff4c0"/>
+    </linearGradient>
+    <radialGradient id="win" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#e0ffff"/>
+      <stop offset="0.5" stop-color="#00c0ff"/>
+      <stop offset="1" stop-color="#0060a0"/>
+    </radialGradient>
+    <radialGradient id="l" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#ff3030"/>
+      <stop offset="1" stop-color="#900000"/>
+    </radialGradient>
+  </defs>
+  <!-- The hull, the jaws cut out of its front -->
+  <path d="M45 0 L59.6 0 L59.6 4.6 L63 8.2 L63 31.8 L59.6 35.4 L59.6 40 L45 40 L39 36 L29 36 L16 29 L0.2 29 L0.2 25 L22 25
+           L22 14 L0.2 14 L0.2 11 L16 11 L29 4 L39 4 Z" fill="url(#h)" stroke="#1e1e38" stroke-width="0.5" stroke-linejoin="round"/>
+  <!-- The jaws, lit on top, shaded below -->
+  <path d="M0.6 11.5 L16 11.5 L16 13.6 L0.6 13.6 Z" fill="url(#arm)"/>
+  <path d="M0.6 25.4 L16 25.4 L16 28.6 L0.6 28.6 Z" fill="url(#arm)" opacity="0.9"/>
+  <path d="M22.3 14 L23.6 14 L23.6 25 L22.3 25 Z" fill="#40405c"/>
+  <!-- Panel lines -->
+  <path d="M28.5 5 L28.5 35 M42.5 2 L42.5 38 M54.5 0.5 L54.5 39.5" stroke="#4a4a6a" stroke-width="0.45"/>
+  <path d="M28.5 5 L28.5 35 M42.5 2 L42.5 38 M54.5 0.5 L54.5 39.5" stroke="#c0c0dc" stroke-width="0.2" transform="translate(0.45 0)" opacity="0.6"/>
+  <!-- Light along the top edges -->
+  <path d="M0.6 11.4 L16 11.4 L29 4.4 L39 4.4 L45 0.4 L59.2 0.4" fill="none" stroke="#f4f4ff" stroke-width="0.5" stroke-linejoin="round"/>
+  <!-- Rows of portholes -->
+  <g fill="url(#win)" stroke="#203050" stroke-width="0.2">
+    <rect x="31" y="12" width="2" height="1.2" rx="0.5"/><rect x="34" y="12" width="2" height="1.2" rx="0.5"/><rect x="37" y="12" width="2" height="1.2" rx="0.5"/>
+    <rect x="43" y="12" width="2" height="1.2" rx="0.5"/><rect x="46" y="12" width="2" height="1.2" rx="0.5"/><rect x="49" y="12" width="2" height="1.2" rx="0.5"/>
+    <rect x="31" y="27" width="2" height="1.2" rx="0.5"/><rect x="34" y="27" width="2" height="1.2" rx="0.5"/><rect x="37" y="27" width="2" height="1.2" rx="0.5"/>
+    <rect x="43" y="27" width="2" height="1.2" rx="0.5"/><rect x="46" y="27" width="2" height="1.2" rx="0.5"/><rect x="49" y="27" width="2" height="1.2" rx="0.5"/>
+  </g>
+  <!-- Engines glowing at the back -->
+  <rect x="61.2" y="10" width="2.8" height="7" rx="0.9" fill="url(#eng)" stroke="#803000" stroke-width="0.25"/>
+  <rect x="61.2" y="23" width="2.8" height="7" rx="0.9" fill="url(#eng)" stroke="#803000" stroke-width="0.25"/>
+  <rect x="63" y="11" width="0.9" height="5" rx="0.4" fill="#ffffff" opacity="0.8"/>
+  <rect x="63" y="24" width="0.9" height="5" rx="0.4" fill="#ffffff" opacity="0.8"/>
+  <!-- Running lights -->
+  <circle cx="2.5" cy="11.6" r="0.75" fill="url(#l)"/>
+  <circle cx="2.5" cy="28.4" r="0.75" fill="url(#l)"/>
+  <circle cx="51.5" cy="3.5" r="0.75" fill="url(#l)"/>
+  <circle cx="51.5" cy="36.5" r="0.75" fill="url(#l)"/>
+</svg>

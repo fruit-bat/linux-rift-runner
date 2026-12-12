@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 7">
+  <!-- A capsule: a glowing pill, lit from inside -->
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.4" stop-color="#fff4d0"/>
+      <stop offset="0.7" stop-color="#ffe000"/>
+      <stop offset="1" stop-color="#ff6000"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.3" y="0.3" width="9.4" height="6.4" rx="3.2" fill="url(#g)" stroke="#ff6000" stroke-width="0.5"/>
+  <ellipse cx="4.2" cy="2" rx="2.4" ry="0.7" fill="#ffffff" opacity="0.85"/>
+</svg>

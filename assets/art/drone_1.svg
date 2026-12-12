@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8">
+  <!-- A drone: a glowing ball of fire with a hot spot, following the ship -->
+  <defs>
+    <radialGradient id="g" cx="38%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.25" stop-color="#ffa000"/>
+      <stop offset="0.7" stop-color="#e04000"/>
+      <stop offset="1" stop-color="#a00000"/>
+    </radialGradient>
+  </defs>
+  <circle cx="4" cy="4" r="3.8" fill="url(#g)" stroke="#a00000" stroke-width="0.3"/>
+  <ellipse cx="2.9" cy="2.6" rx="1.1" ry="0.7" fill="#ffffff" opacity="0.85"/>
+</svg>

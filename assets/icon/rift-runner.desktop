@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Rift Runner
+Comment=Fly the rift, sink the warship
+Exec=rift-runner
+Icon=rift-runner
+Terminal=false
+Categories=Game;ArcadeGame;
+Keywords=shooter;arcade;scroller;

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 12">
+  <!-- A wasp, facing right: a striped body, amber thorax and head, a red eye, its sting behind -->
+  <defs>
+    <linearGradient id="y" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#fff090"/>
+      <stop offset="0.45" stop-color="#ffd000"/>
+      <stop offset="1" stop-color="#a06800"/>
+    </linearGradient>
+    <radialGradient id="t" cx="40%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ffd080"/>
+      <stop offset="0.5" stop-color="#d08000"/>
+      <stop offset="1" stop-color="#704000"/>
+    </radialGradient>
+    <radialGradient id="h" cx="40%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ffe0a0"/>
+      <stop offset="0.5" stop-color="#ffb000"/>
+      <stop offset="1" stop-color="#905000"/>
+    </radialGradient>
+    <radialGradient id="e" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ff9090"/>
+      <stop offset="0.5" stop-color="#e00000"/>
+      <stop offset="1" stop-color="#500000"/>
+    </radialGradient>
+    <linearGradient id="wing" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#c8e4ff" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <path d="M11 8.6 L9 12 M14 8.6 L12 12 M17 8.6 L15 12" stroke="#303030" stroke-width="0.45" stroke-linecap="round"/>
+  <path d="M0 6.5 L1.2 5.9 L1.2 7.1 Z" fill="#202020"/>
+  <path d="M0.50 6.50 L0.78 5.78 L1.07 5.50 L1.35 5.29 L1.63 5.12 L1.92 4.97 L2.20 4.85 L2.20 8.15 L1.92 8.03 L1.63 7.88 L1.35 7.71 L1.07 7.50 L0.78 7.22 L0.50 6.50 Z" fill="url(#y)"/><path d="M2.20 4.85 L2.45 4.75 L2.70 4.67 L2.95 4.59 L3.20 4.52 L3.45 4.46 L3.70 4.40 L3.70 8.60 L3.45 8.54 L3.20 8.48 L2.95 8.41 L2.70 8.33 L2.45 8.25 L2.20 8.15 Z" fill="#1a1a1a"/><path d="M3.70 4.40 L3.95 4.35 L4.20 4.30 L4.45 4.26 L4.70 4.23 L4.95 4.20 L5.20 4.17 L5.20 8.83 L4.95 8.80 L4.70 8.77 L4.45 8.74 L4.20 8.70 L3.95 8.65 L3.70 8.60 Z" fill="url(#y)"/><path d="M5.20 4.17 L5.45 4.15 L5.70 4.13 L5.95 4.12 L6.20 4.11 L6.45 4.10 L6.70 4.10 L6.70 8.90 L6.45 8.90 L6.20 8.89 L5.95 8.88 L5.70 8.87 L5.45 8.85 L5.20 8.83 Z" fill="#1a1a1a"/><path d="M6.70 4.10 L6.95 4.10 L7.20 4.11 L7.45 4.12 L7.70 4.13 L7.95 4.15 L8.20 4.17 L8.20 8.83 L7.95 8.85 L7.70 8.87 L7.45 8.88 L7.20 8.89 L6.95 8.90 L6.70 8.90 Z" fill="url(#y)"/><path d="M8.20 4.17 L8.45 4.20 L8.70 4.23 L8.95 4.26 L9.20 4.30 L9.45 4.35 L9.70 4.40 L9.70 8.60 L9.45 8.65 L9.20 8.70 L8.95 8.74 L8.70 8.77 L8.45 8.80 L8.20 8.83 Z" fill="#1a1a1a"/><path d="M9.70 4.40 L9.95 4.46 L10.20 4.52 L10.45 4.59 L10.70 4.67 L10.95 4.75 L11.20 4.85 L11.20 8.15 L10.95 8.25 L10.70 8.33 L10.45 8.41 L10.20 8.48 L9.95 8.54 L9.70 8.60 Z" fill="url(#y)"/><path d="M11.20 4.85 L11.48 4.97 L11.77 5.12 L12.05 5.29 L12.33 5.50 L12.62 5.78 L12.90 6.50 L12.90 6.50 L12.62 7.22 L12.33 7.50 L12.05 7.71 L11.77 7.88 L11.48 8.03 L11.20 8.15 Z" fill="#1a1a1a"/>
+  <ellipse cx="6.7" cy="6.5" rx="6.2" ry="2.4" fill="none" stroke="#202020" stroke-width="0.3"/>
+  <path d="M2.5 5.1 C5 4.4 8.5 4.4 11 5" fill="none" stroke="#ffffff" stroke-width="0.3" opacity="0.6"/>
+  <circle cx="15.1" cy="6.5" r="2.4" fill="url(#t)" stroke="#402400" stroke-width="0.3"/>
+  <path d="M21.4 4.6 Q22 3.6 22.9 3.2" fill="none" stroke="#303030" stroke-width="0.35" stroke-linecap="round"/>
+  <ellipse cx="20.3" cy="6.4" rx="2.9" ry="2.3" fill="url(#h)" stroke="#402400" stroke-width="0.3"/>
+  <ellipse cx="21.1" cy="6.2" rx="1.1" ry="1.3" fill="url(#e)"/>
+  <circle cx="20.8" cy="5.7" r="0.3" fill="#ffffff"/>
+  <ellipse cx="10" cy="3.0" rx="6" ry="0.95" fill="url(#wing)" stroke="#a0c8ff" stroke-width="0.2"/>
+</svg>

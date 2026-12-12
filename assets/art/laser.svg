@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 2">
+  <!-- LASER: a long cyan beam, white-hot in the middle -->
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#0090ff" stop-opacity="0.2"/>
+      <stop offset="0.16" stop-color="#20b0ff"/>
+      <stop offset="0.95" stop-color="#80e8ff"/>
+      <stop offset="1" stop-color="#20b0ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="38" height="2" rx="1" fill="url(#g)"/>
+  <rect x="6" y="0.6" width="30" height="0.8" rx="0.4" fill="#f0ffff"/>
+</svg>

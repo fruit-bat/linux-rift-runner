@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 10">
+  <!-- A turret: a gun barrel over an armoured dome, on a dark base -->
+  <defs>
+    <linearGradient id="barrel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#c8c8d8"/>
+      <stop offset="1" stop-color="#707088"/>
+    </linearGradient>
+    <linearGradient id="barrelv" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#c8c8d8"/>
+      <stop offset="1" stop-color="#707088"/>
+    </linearGradient>
+    <radialGradient id="dome" cx="40%" cy="20%" r="80%">
+      <stop offset="0" stop-color="#e8e8ff"/>
+      <stop offset="0.4" stop-color="#9090d0"/>
+      <stop offset="1" stop-color="#404078"/>
+    </radialGradient>
+    <linearGradient id="base" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#6a6aa0"/>
+      <stop offset="1" stop-color="#2a2a50"/>
+    </linearGradient>
+    <radialGradient id="l" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#ff3030"/>
+      <stop offset="1" stop-color="#900000"/>
+    </radialGradient>
+  </defs>
+  <path d="M7.1 0 L8.9 0 L8.9 5 L7.1 5 Z" fill="url(#barrelv)" stroke="#303050" stroke-width="0.25"/><rect x="6.9" y="0" width="2.2" height="0.9" rx="0.3" fill="#a0a0b0"/>
+  <path d="M2 8.2 C2 5.6 4.6 4 8 4 C11.4 4 14 5.6 14 8.2 Z" fill="url(#dome)" stroke="#282850" stroke-width="0.3"/>
+  <path d="M5 5.6 C6 4.9 7.2 4.7 8.4 4.8" fill="none" stroke="#ffffff" stroke-width="0.4" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="5" cy="7.3" r="0.6" fill="url(#l)"/>
+  <circle cx="11" cy="7.3" r="0.6" fill="url(#l)"/>
+  <path d="M1 8 L15 8 L16 9 L16 10 L0 10 L0 9 Z" fill="url(#base)" stroke="#1a1a38" stroke-width="0.25"/>
+</svg>

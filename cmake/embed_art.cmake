@@ -1,0 +1,18 @@
+# Puts the vector art in the program: cmake -DOUT=art.h -DDIR=assets/art -P embed_art.cmake
+# Each assets/art/<name>.svg becomes text in a table looked up by name.
+file(GLOB svgs "${DIR}/*.svg")
+list(SORT svgs)
+set(body "// Made from ${DIR} by cmake/embed_art.cmake\n")
+set(table "")
+set(i 0)
+foreach(svg ${svgs})
+	get_filename_component(name ${svg} NAME_WE)
+	file(READ ${svg} hex HEX)
+	string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," bytes "${hex}")
+	string(APPEND body "static const unsigned char _art${i}[] = {${bytes}0x00};\n")
+	string(APPEND table "\t{ \"${name}\", _art${i}, sizeof(_art${i}) - 1 },\n")
+	math(EXPR i "${i} + 1")
+endforeach()
+string(APPEND body "static const struct { const char* name; const unsigned char* svg; unsigned long size; } _art[] = {\n${table}\t{ 0, 0, 0 },\n};\n")
+file(WRITE "${OUT}.tmp" "${body}")
+file(COPY_FILE "${OUT}.tmp" "${OUT}" ONLY_IF_DIFFERENT)

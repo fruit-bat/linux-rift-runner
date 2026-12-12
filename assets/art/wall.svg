@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 10">
+  <!-- A wall before the core: a slab of glowing blue armour -->
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#f0f0ff"/>
+      <stop offset="0.4" stop-color="#90b0f0"/>
+      <stop offset="1" stop-color="#3040a0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.1" y="0" width="2.8" height="10" rx="0.6" fill="url(#g)" stroke="#202870" stroke-width="0.2"/>
+  <path d="M0.6 0.6 L0.6 9.4" stroke="#ffffff" stroke-width="0.3" opacity="0.8"/>
+  <path d="M0.3 3.3 L2.7 3.3 M0.3 6.7 L2.7 6.7" stroke="#2a3a90" stroke-width="0.2"/>
+</svg>

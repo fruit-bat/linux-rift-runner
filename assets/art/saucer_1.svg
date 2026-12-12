@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 6">
+  <!-- A saucer: a glass dome on a green disc, lights running round its rim -->
+  <defs>
+    <radialGradient id="dome" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#90f4ff"/>
+      <stop offset="1" stop-color="#0090c0"/>
+    </radialGradient>
+    <linearGradient id="disc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#b0ffb0"/>
+      <stop offset="0.45" stop-color="#40d040"/>
+      <stop offset="1" stop-color="#106020"/>
+    </linearGradient>
+    <radialGradient id="l" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#ff4040"/>
+      <stop offset="1" stop-color="#a00000"/>
+    </radialGradient>
+  </defs>
+  <path d="M4.6 2.4 C4.8 0.6 6.4 0 8 0 C9.6 0 11.2 0.6 11.4 2.4 Z" fill="url(#dome)" stroke="#005070" stroke-width="0.25"/>
+  <path d="M4.3 5.2 L5.8 5.2 L5.6 6 L4.5 6 Z M10.2 5.2 L11.7 5.2 L11.5 6 L10.4 6 Z" fill="#105020"/>
+  <ellipse cx="8" cy="3.6" rx="7.9" ry="1.65" fill="url(#disc)" stroke="#0a3a14" stroke-width="0.28"/>
+  <path d="M2 3.1 C5 2.6 11 2.6 14 3.1" fill="none" stroke="#e0ffe0" stroke-width="0.25" opacity="0.7"/>
+  <circle cx="4.5" cy="3.5" r="0.55" fill="url(#l)"/><circle cx="8.5" cy="3.5" r="0.55" fill="url(#l)"/><circle cx="12.5" cy="3.5" r="0.55" fill="url(#l)"/>
+</svg>

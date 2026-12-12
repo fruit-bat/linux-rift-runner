@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 9">
+  <!-- A dart, facing left: a pointed body, swept wings, one eye -->
+  <defs>
+    <linearGradient id="b" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#fff060"/>
+      <stop offset="0.45" stop-color="#ffb000"/>
+      <stop offset="1" stop-color="#c05000"/>
+    </linearGradient>
+    <linearGradient id="w" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#fff060"/>
+      <stop offset="1" stop-color="#ffb000"/>
+    </linearGradient>
+  </defs>
+  <path d="M10.4 1.2 L8.2 1.3 L3.6 2.8 L5.5 3.5 L10.6 3.5 Z" fill="url(#w)" stroke="#7a2a00" stroke-width="0.3" stroke-linejoin="round"/>
+  <path d="M10.4 7.8 L8.2 7.7 L3.6 6.2 L5.5 5.5 L10.6 5.5 Z" fill="url(#w)" stroke="#7a2a00" stroke-width="0.3" stroke-linejoin="round"/>
+  <!-- Body, nose to tail -->
+  <path d="M0.1 4.5 C1.5 3.4 3 2.9 5 2.9 L12 3.1 L15.9 4.1 L15.9 4.9 L12 5.9 L5 6.1 C3 6.1 1.5 5.6 0.1 4.5 Z"
+        fill="url(#b)" stroke="#7a2a00" stroke-width="0.32" stroke-linejoin="round"/>
+  <path d="M2.2 3.9 C3.6 3.3 6 3.3 11.5 3.5" fill="none" stroke="#ffffff" stroke-width="0.3" opacity="0.6" stroke-linecap="round"/>
+  <!-- Tail fins -->
+  <path d="M12.2 3.1 L15.6 2.9 L15.9 4.1 Z M12.2 5.9 L15.6 6.1 L15.9 4.9 Z" fill="#fff060" stroke="#7a2a00" stroke-width="0.25"/>
+  <!-- The eye -->
+  <ellipse cx="5.9" cy="4.5" rx="1.25" ry="1.15" fill="#ffffff" stroke="#7a2a00" stroke-width="0.2"/>
+  <circle cx="5.6" cy="4.5" r="0.55" fill="#000000"/>
+  <circle cx="5.4" cy="4.25" r="0.2" fill="#ffffff"/>
+</svg>
