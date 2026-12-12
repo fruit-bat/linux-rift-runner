@@ -119,7 +119,7 @@ static bool wanted(const char* list, uint32_t n) {
 }
 
 static void usage(void) {
-	printf("rift-runner [-f] [--novsync] [--scale n] [--crt] [--glow n]\n"
+	printf("rift-runner [-f] [--novsync] [--scale n] [--crt] [--glow n] [--noglow] [--version]\n"
 		"rift-runner --scenario mode [--frames n] [--shots f1,f2,...] [--out dir] [--size wxh]\n"
 		"  -f              start full screen (F11 changes it)\n"
 		"  --novsync       keep time by the clock, not the display\n"
@@ -128,6 +128,8 @@ static void usage(void) {
 		"  --glow n        how strong the halos round shots and explosions are,\n"
 		"                  0 for none to 1 for the most (0.4); [ and ] change it,\n"
 		"                  F9 turns it off and on\n"
+		"  --noglow        start with no glow\n"
+		"  --version       print the version\n"
 		"  --scenario mode a scenario presses the buttons (see tools/scenario.c),\n"
 		"                  for n frames (3000), saving those listed as PNGs in dir,\n"
 		"                  as if in a window w by h pixels (1280x960)\n"
@@ -162,6 +164,10 @@ int main(int argc, char** argv) {
 		else if (!strcmp(argv[i], "--frames") && i + 1 < argc) max_frames = (uint32_t)atoi(argv[++i]);
 		else if (!strcmp(argv[i], "--shots") && i + 1 < argc) shots = argv[++i];
 		else if (!strcmp(argv[i], "--out") && i + 1 < argc) _out = argv[++i];
+		else if (!strcmp(argv[i], "--version")) {
+			printf("rift-runner %s\n", RR_VERSION_TEXT);
+			return 0;
+		}
 		else if (!strcmp(argv[i], "--size") && i + 1 < argc && sscanf(argv[++i], "%dx%d", &size_w, &size_h) == 2) {}
 		else {
 			usage();
@@ -176,7 +182,7 @@ int main(int argc, char** argv) {
 		remove(host_save_path("hiscores.txt"));
 	}
 
-	SDL_SetAppMetadata("Rift Runner", "0.2", "uk.fruit-bat.rift-runner");
+	SDL_SetAppMetadata("Rift Runner", RR_VERSION_TEXT, "uk.fruit-bat.rift-runner");
 	if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_AUDIO | SDL_INIT_GAMEPAD | SDL_INIT_JOYSTICK)) {
 		fprintf(stderr, "rift-runner: %s\n", SDL_GetError());
 		return 1;

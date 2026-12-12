@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
 project(rift_runner VERSION 1.0.0 LANGUAGES C)
+set(RR_VERSION ${PROJECT_VERSION} CACHE STRING "The version, of the program and the .deb (a release build sets it from its tag)")
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_EXTENSIONS ON)
@@ -78,7 +79,7 @@ add_executable(rift-runner
 )
 add_dependencies(rift-runner shaders art font)
 target_include_directories(rift-runner PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/shaders)
-target_compile_definitions(rift-runner PRIVATE GAME_FLUID=1)
+target_compile_definitions(rift-runner PRIVATE GAME_FLUID=1 RR_VERSION_TEXT="${RR_VERSION}")
 target_link_libraries(rift-runner PRIVATE rr_core PkgConfig::SDL3 PkgConfig::SDL3_IMAGE PkgConfig::FLUIDSYNTH PkgConfig::FREETYPE)
 
 # The game driven by a scenario, with no window, GPU or sound
@@ -93,6 +94,11 @@ target_link_libraries(rift-runner-art PRIVATE rr_core PkgConfig::SDL3 PkgConfig:
 
 # Installing, and the .deb made from that: cmake --build build --target package
 include(GNUInstallDirs)
+# The man page, with the version put in, compressed as Debian has them
+configure_file(man/rift-runner.6.in ${CMAKE_CURRENT_BINARY_DIR}/man/rift-runner.6 @ONLY)
+file(ARCHIVE_CREATE OUTPUT ${CMAKE_CURRENT_BINARY_DIR}/man/rift-runner.6.gz
+	PATHS ${CMAKE_CURRENT_BINARY_DIR}/man/rift-runner.6 FORMAT raw COMPRESSION GZip COMPRESSION_LEVEL 9)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/man/rift-runner.6.gz DESTINATION ${CMAKE_INSTALL_MANDIR}/man6)
 install(TARGETS rift-runner RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES assets/icon/rift-runner.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES assets/icon/rift-runner.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
@@ -101,7 +107,6 @@ install(FILES LICENSE README.md assets/fonts/LICENSE-DejaVu.txt DESTINATION ${CM
 set(RR_MAINTAINER "fruit-bat" CACHE STRING "The .deb's maintainer, as Name <email>")
 set(CPACK_GENERATOR DEB)
 set(CPACK_PACKAGE_NAME rift-runner)
-set(RR_VERSION ${PROJECT_VERSION} CACHE STRING "The .deb's version (a release build sets it from its tag)")
 set(CPACK_PACKAGE_VERSION ${RR_VERSION})
 set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "Side-scrolling shooter: fly the rift, sink the warship")
 set(CPACK_PACKAGE_DESCRIPTION "Rift Runner, a side-scrolling arcade shooter with SDL3 on Vulkan, FluidSynth music and gamepad support.")

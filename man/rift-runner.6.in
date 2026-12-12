@@ -1,0 +1,169 @@
+.\" The man page for rift-runner. CMake puts in the version and makes
+.\" rift-runner.6.gz from this, for the .deb: see CMakeLists.txt.
+.TH RIFT-RUNNER 6 "" "rift-runner @RR_VERSION@" "Games"
+.SH NAME
+rift-runner \- side-scrolling shooter: fly the rift, sink the warship
+.SH SYNOPSIS
+.B rift-runner
+.RB [ \-f ]
+.RB [ \-\-novsync ]
+.RB [ \-\-scale
+.IR n ]
+.RB [ \-\-crt ]
+.RB [ \-\-glow
+.IR n ]
+.RB [ \-\-noglow ]
+.br
+.B rift-runner \-\-scenario
+.I mode
+.RB [ \-\-frames
+.IR n ]
+.RB [ \-\-shots
+.IR f1,f2,... ]
+.RB [ \-\-out
+.IR dir ]
+.RB [ \-\-size
+.IR w x h ]
+.SH DESCRIPTION
+.B rift-runner
+is an arcade shooter. Fly the ship through the ridges, caverns, debris
+field, city and fortress of the rift, shooting what flies and what stands
+on the ground, bombing what is below and taking on fuel, then sink the
+warship at the end. Each time round is harder.
+.PP
+Shooting things down lights up the power bar at the bottom; the power
+key takes the power up that is lit: speed, bombs, twin shots, laser, a
+drone, an orb, and the charged beam. Out of fuel, the ship sinks, and is
+lost when it reaches the ground; shooting or bombing a fuel tank tops it up.
+.PP
+The game is drawn with SDL3 on Vulkan, with the music and sounds played
+by FluidSynth from a General MIDI soundfont. It is always 480 of its
+pixels high, and as wide as the window's shape makes it, from 640 (4:3)
+to 1152 (2.4:1).
+.SH OPTIONS
+.TP
+.BR \-f ", " \-\-fullscreen
+Start full screen.
+.TP
+.B \-\-novsync
+Keep time by the clock, not the display. On a display that isn't 60 Hz
+the game keeps time by the clock anyway.
+.TP
+.BI \-\-scale " n"
+Open the window
+.I n
+times 640x480.
+.TP
+.B \-\-crt
+Scanlines, the look of an old monitor.
+.TP
+.BI \-\-glow " n"
+How strong the halos round shots and explosions are, 0 for none to 1 for
+the most (0.4).
+.TP
+.B \-\-noglow
+Start with no glow.
+.TP
+.BI \-\-scenario " mode"
+For testing: a scenario presses the buttons (attract, play, tour, boss,
+giants, powers, pause, settings, demoset, controls), for
+.B \-\-frames
+.I n
+frames (3000), saving the frames listed by
+.B \-\-shots
+as PNG files in the
+.B \-\-out
+directory, as if in a window
+.IR w x h
+pixels
+.RB ( \-\-size ,
+1280x960). The game is silent, and its high scores and controls are kept
+in that directory, not the usual one.
+.TP
+.BR \-h ", " \-\-help
+Print the options and keys.
+.TP
+.B \-\-version
+Print the version.
+.SH KEYS
+.TP
+.BR "Arrows " or " WASD"
+Fly. (Pad: D-pad or left stick. Joystick: stick or hat.)
+.TP
+.BR Z " or " space
+Fire. Hold it to charge the beam, and let go to fire it. (Pad: A.
+Joystick: button 1.)
+.TP
+.B M
+Drop a bomb. (Pad: B or X. Joystick: button 2.)
+.TP
+.BR C " or " shift
+Take the power up lit on the power bar. (Pad: Back, Y or a shoulder
+button. Joystick: buttons 3 and 4.)
+.TP
+.BR Enter ", " Esc " or " P
+The settings; in a game or the demo, pause with them. (Pad: Start.
+Joystick: button 10.)
+.TP
+.BR F11 " or " Alt+Enter
+Full screen or not.
+.TP
+.B F8
+Scanlines on or off.
+.TP
+.B F9
+Glow on or off.
+.TP
+.BR [ " and " ]
+Glow weaker, stronger.
+.TP
+.B F10
+Whole-number pixels (sharp, perhaps with borders), or fill the window.
+.TP
+.B Ctrl+Q
+Quit.
+.PP
+Fire or bomb starts a game. A pad is any controller SDL knows the
+layout of; any other joystick, pad or arcade stick is read by its axes,
+hats and buttons. Up to four of each.
+.PP
+The settings are music on or off, the tune to fly to, the round a game
+starts at, whether the demo game is heard, the controls, and a sound
+test. In the settings the keyboard always works: arrows choose, Enter or
+space is fire, Backspace is bomb and Esc goes back. On the CONTROLS page
+every action has a column of keys and one of pad and joystick controls;
+fire waits for a key, button, stick or hat and adds it, bomb clears the
+column.
+.SH FILES
+.TP
+.I ~/.local/share/rift-runner/hiscores.txt
+The high scores.
+.TP
+.I ~/.local/share/rift-runner/controls.txt
+The controls, as changed on the CONTROLS page.
+.TP
+.I /usr/share/sounds/sf2/FluidR3_GM.sf2
+The soundfont, or else
+.I default-GM.sf2
+or
+.I TimGM6mb.sf2
+there. With none the game is silent.
+.SH ENVIRONMENT
+.TP
+.B XDG_DATA_HOME
+If set, the files are kept in
+.I $XDG_DATA_HOME/rift-runner
+instead.
+.TP
+.B RIFT_RUNNER_SF2
+The soundfont to use.
+.TP
+.B RIFT_RUNNER_FPS
+If set, print the frames a second every 5 seconds.
+.TP
+.B RIFT_RUNNER_GPU_DEBUG
+If set, turn on the GPU's debug checks.
+.SH LICENSE
+MIT. The bigger text is DejaVu Sans Bold, under the Bitstream Vera
+licence; the 8x8 font is Viznut's unscii, public domain. See
+.IR /usr/share/doc/rift-runner .

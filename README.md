@@ -16,10 +16,10 @@ beam, bullets and explosions glow, and there are scanlines, as on an old CRT mon
 wanted. More is planned (see [Plans](#plans)).
 
 <p>
-  <img src="images/title.png" width="48%" alt="The title, over the ridges going by">
-  <img src="images/city.png" width="48%" alt="Over the city, rockets and fuel on the roofs, a wave of darts coming in">
+  <img src="images/title.png" width="48%" alt="The title, over the ridges going by, in a 16:9 window">
+  <img src="images/city.png" width="48%" alt="Over the city, rockets on the roofs, a wave of darts going up in flames">
   <img src="images/fortress.png" width="48%" alt="Through the fortress, turrets above and below">
-  <img src="images/warship.png" width="48%" alt="The warship, its walls shot away, the core bare">
+  <img src="images/warship.png" width="48%" alt="The warship, the beam charged up to fire at it">
 </p>
 
 ## Building
@@ -35,7 +35,7 @@ cmake --build build
 ```
 
 ```
-rift-runner [-f] [--novsync] [--scale n] [--crt] [--glow n]
+rift-runner [-f] [--novsync] [--scale n] [--crt] [--glow n] [--noglow] [--version]
   -f              start full screen (F11 changes it)
   --novsync       keep time by the clock, not the display
   --scale n       the window n times 640x480
@@ -64,7 +64,8 @@ cmake --build build --target package
 sudo apt install ./build/rift-runner_1.0.0_amd64.deb
 ```
 
-It puts the game in `/usr/bin` with a menu entry and icon, and needs the SDL3, SDL3_image,
+It puts the game in `/usr/bin` with a menu entry, an icon and a man page (`man rift-runner`, from
+`man/rift-runner.6.in`), and needs the SDL3, SDL3_image,
 FluidSynth, FreeType and Vulkan libraries, which apt installs with it. It recommends a Vulkan
 driver and `fluid-soundfont-gm`. The version is the one in `project()` in `CMakeLists.txt`, or
 `-DRR_VERSION=x.y.z`; the maintainer is set with `-DRR_MAINTAINER="Name <email>"`. A .deb works
